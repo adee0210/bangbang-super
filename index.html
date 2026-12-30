@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BangBang Super - Bắn tank 5 đấu 5 trên điện thoại và máy tính</title>
+<meta name="description" content="Tải BangBang Super cho Android và Windows. Tin tức, sự kiện tuần, hướng dẫn cài đặt.">
+<meta name="theme-color" content="#071430">
+<meta property="og:title" content="BangBang Super"><meta property="og:description" content="Bắn tank 5 đấu 5. Tải cho Android và Windows."><meta property="og:image" content="img/lobby.webp">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:BVN;src:url(font/BeVietnamPro-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:BVN;src:url(font/BeVietnamPro-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:BVN;src:url(font/BeVietnamPro-ExtraBold.ttf);font-weight:800;font-display:swap}
+:root{--nen:#050d22;--the:#0d2349;--the2:#12305f;--vien:#2f5d9c;--vang:#ffd75a;--cam:#f5a524;--chu:#eaf2ff;--mo:#a9c0e2}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:BVN,system-ui,sans-serif;background:var(--nen);color:var(--chu);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--vang);outline-offset:3px;border-radius:8px}
+.khung{width:min(1160px,100% - 32px);margin-inline:auto}
+header{position:sticky;top:0;z-index:9;background:#071430f2;border-bottom:2px solid #ffd75a80}
+header .khung{display:flex;align-items:center;gap:22px;height:64px}
+header img{height:50px;width:auto}
+nav{display:flex;gap:20px;margin-left:auto;font-weight:700;font-size:15px}
+nav a:hover{color:var(--vang)}
+.nut{display:inline-flex;flex-direction:column;justify-content:center;min-height:60px;padding:8px 26px;border-radius:14px;font-weight:800;font-size:18px;line-height:1.25;border:2px solid #fff0b0;background:linear-gradient(#ffd05a,#f08a12);color:#2a1500;transition:transform .15s,filter .15s}
+.nut small{font-size:12px;font-weight:700}
+.nut:hover{transform:translateY(-2px);filter:brightness(1.08)}.nut:active{transform:scale(.97)}
+.nut.xanh{background:linear-gradient(#2f6fc4,#174586);border-color:#7fb4f2;color:#fff}
+.nut.nho{min-height:40px;font-size:15px;padding:4px 18px;border-radius:11px}
+.dau{position:relative;overflow:hidden;background:url(img/lobby.webp) center/cover}
+.dau:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050d22f2 0,#050d22c4 42%,#050d2233 75%),linear-gradient(0deg,#050d22,#050d2200 34%)}
+.dau .khung{position:relative;padding:56px 0 72px;min-height:min(640px,84vh);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px}
+.dau .logo{width:min(400px,72vw)}
+h1{font-size:clamp(26px,4.2vw,42px);line-height:1.2;font-weight:800;max-width:15em;text-wrap:balance}
+.dau p{max-width:34em;font-size:17px}
+.hang{display:flex;flex-wrap:wrap;gap:14px}
+.bao{background:linear-gradient(90deg,#8a5410,#c9801c 50%,#8a5410);font-weight:700;padding:11px 0;text-align:center}
+section{padding:64px 0}
+h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;color:var(--vang);line-height:1.25;margin-bottom:22px}
+.luoi{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.the{background:linear-gradient(var(--the2),var(--the));border:2px solid var(--vien);border-radius:16px;padding:20px}
+.the h3{font-size:18px;line-height:1.35;margin:4px 0 8px}
+.the p,.the li{color:var(--mo);font-size:15px}
+.nhan{color:var(--vang);font-size:13px;font-weight:700}
+.dot{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:linear-gradient(100deg,#5b2470,#7d3596);border:2px solid #e3a1ff;border-radius:18px;padding:22px;margin-bottom:18px}
+.dot img{width:92px}.dot h3{font-size:clamp(20px,3vw,28px);color:var(--vang);line-height:1.25}
+.dem{font-weight:800;font-size:20px;text-align:right;font-variant-numeric:tabular-nums}.dem small{display:block;font-size:13px;font-weight:400}
+.anh{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.anh img{border-radius:14px;border:2px solid var(--vien);width:100%;height:auto}.anh figcaption{color:var(--mo);font-size:14px;margin-top:6px}
+.toi{background:#081833}
+ol{padding-left:22px}ol li{margin-bottom:6px}
+details{background:var(--the);border:2px solid var(--vien);border-radius:14px;padding:14px 18px;margin-bottom:12px}summary{font-weight:700;cursor:pointer}details p{color:var(--mo);margin-top:8px}
+footer{border-top:1px solid #2f5d9c80;padding:26px 0;color:var(--mo);font-size:14px}
+@media(max-width:760px){header .khung{gap:10px}nav{gap:14px;font-size:14px}nav .an,header .nut{display:none}.dau{background-position:68% center}.dau:before{background:linear-gradient(0deg,#050d22 8%,#050d22c0 60%,#050d2270)}.dau .khung{justify-content:flex-end;padding:40px 0 44px}.nut{flex:1 1 100%;align-items:center}.dot{grid-template-columns:auto 1fr}.dot img{width:64px}.dem{grid-column:1/-1;text-align:left}.anh{grid-template-columns:1fr}section{padding:46px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="khung"><a href="#top" aria-label="BangBang Super"><img src="img/logo.webp" alt="BangBang Super" width="67" height="50"></a>
+<nav><a href="#tin">Tin tức</a><a href="#sukien">Sự kiện</a><a href="#game" class="an">Trò chơi</a><a href="#tai">Tải game</a></nav><a class="nut nho" href="#tai">Tải ngay</a></div></header>
+<main id="top">
+<div class="dau"><div class="khung"><img class="logo" src="img/logo.webp" alt="" width="400" height="300">
+<h1>Lên tank, vào trận 5 đấu 5</h1><p>Đấu trường, xếp hạng, 19 chương phụ bản và bang hội. Chơi chung một tài khoản trên điện thoại và máy tính.</p>
+<div class="hang"><a class="nut" data-tai="BangBang-64bit.apk">Tải cho Android<small>Tệp APK, 27 MB</small></a><a class="nut xanh" data-tai="BangBang-Windows.zip">Tải cho Windows<small>Tệp ZIP, 39 MB</small></a></div></div></div>
+<div class="bao" id="bao" hidden></div>
+<section id="tin"><div class="khung"><h2>Tin tức và thông báo</h2><div class="luoi" id="ds"><p>Đang tải tin…</p></div></div></section>
+<section id="sukien" class="toi"><div class="khung"><h2>Sự kiện đang mở</h2>
+<div class="dot"><img id="ev-anh" src="img/2001561.png" alt=""><div><h3 id="ev-ten">Sự kiện tuần</h3><p>Đăng nhập, làm nhiệm vụ để gom vật phẩm rồi đổi quà. <span id="ev-sau"></span></p></div><div class="dem"><small>Kết thúc sau</small><span id="ev-dem">…</span></div></div>
+<div class="luoi">
+<div class="the"><h3>Sổ Chiến Công</h3><p>50 cấp mỗi tháng. Làm nhiệm vụ ngày và tuần để lên cấp, nhận quà ở từng cấp.</p></div>
+<div class="the"><h3>Vòng Quay May Mắn</h3><p>Mỗi ngày một lượt miễn phí. Quay đủ 150 lượt chắc chắn có giải lớn. Tỉ lệ từng ô ghi rõ trong game.</p></div>
+<div class="the"><h3>Đổi Quà</h3><p>Vật phẩm của các đợt trước vẫn đổi được. Mảnh tank và mảnh trang phục đổi thẳng trong Shop.</p></div></div></div></section>
+<section id="game"><div class="khung"><h2>Trong trò chơi</h2><div class="anh">
+<figure><img src="img/lobby.webp" alt="Sảnh chính trên boong tàu" loading="lazy" width="1732" height="800"><figcaption>Sảnh Boong Tàu</figcaption></figure>
+<figure><img src="img/battle.webp" alt="Trận đấu phụ bản với nút chiêu trên màn hình" loading="lazy" width="1732" height="800"><figcaption>Phụ bản với nút chiêu cảm ứng</figcaption></figure>
+<figure><img src="img/event.webp" alt="Trang sự kiện tuần" loading="lazy" width="1732" height="800"><figcaption>Sự kiện tuần</figcaption></figure>
+<figure><img src="img/wheel.webp" alt="Vòng Quay May Mắn" loading="lazy" width="1732" height="800"><figcaption>Vòng Quay May Mắn</figcaption></figure></div></div></section>
+<section id="tai" class="toi"><div class="khung"><h2>Tải và cài đặt</h2><div class="luoi" style="margin-bottom:22px">
+<div class="the"><h3>Android</h3><ol><li>Tải tệp APK.</li><li>Mở tệp, cho phép cài từ nguồn này khi máy hỏi.</li><li>Mở game. Lần đầu game tải thêm khoảng 65 MB, nên dùng Wi-Fi.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" data-tai="BangBang-64bit.apk">Tải bản 64-bit<small>27 MB, hầu hết máy mới</small></a><a class="nut xanh" data-tai="BangBang.apk">Tải bản đầy đủ<small>52 MB, máy đời cũ</small></a></div></div>
+<div class="the"><h3>Windows</h3><ol><li>Tải tệp ZIP rồi giải nén.</li><li>Chạy BangBang.exe.</li><li>Nếu Windows cảnh báo: chọn Thông tin thêm, rồi Vẫn chạy.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" data-tai="BangBang-Windows.zip">Tải cho Windows<small>39 MB</small></a></div></div></div>
+<details><summary>Đã cài bản cũ thì sao?</summary><p>Cài đè lên, không cần gỡ. Tài khoản và dữ liệu nằm trên máy chủ nên không mất.</p></details>
+<details><summary>Có bản cho iPhone không?</summary><p>Hiện chưa có.</p></details>
+<details><summary>Không vào được game?</summary><p>Đóng hẳn game rồi mở lại sau vài phút. Máy chủ có thể đang cập nhật, và game sẽ tự tìm địa chỉ mới.</p></details></div></section>
+</main>
+<footer><div class="khung">BangBang Super. Trò chơi do người hâm mộ vận hành, không liên kết với nhà phát hành Bang Bang gốc.</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const REPO=location.hostname.endsWith('.github.io')?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'';
+document.querySelectorAll('[data-tai]').forEach(a=>{a.href=REPO?`https://github.com/${REPO}/releases/latest/download/${a.dataset.tai}`:'#tai'});
+fetch('tin.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+  if(d.thong_bao){$('bao').textContent=d.thong_bao;$('bao').hidden=false}
+  $('ds').replaceChildren(...d.tin.map(t=>{const e=document.createElement('article');e.className='the';
+    const p=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;x.textContent=txt;e.append(x)};
+    p('div','nhan',t.loai+' · '+t.ngay.split('-').reverse().join('/'));p('h3','',t.tieu_de);p('p','',t.noi_dung);return e}))
+}).catch(()=>{$('ds').textContent='Chưa tải được tin, hãy tải lại trang.'});
+// same weeks as the game server (server/src/season.js): Monday 00:00, Vietnam time
+const DOT=[['Lễ Hội Hoa Xuân','2001550'],['Lễ Hội Bóng Bay','2001551'],['Đêm Hội Đèn Lồng','2001561'],['Huy Chương Ánh Dương','2004034']];
+function dem(){const w=Math.floor((Math.floor((Date.now()+252e5)/864e5)+3)/7),het=((w+1)*7-3)*864e5-252e5,s=Math.max(0,Math.floor((het-Date.now())/1e3)),t=DOT[w%4];
+  $('ev-ten').textContent=t[0];if(!$('ev-anh').src.endsWith(t[1]+'.png'))$('ev-anh').src='img/'+t[1]+'.png';$('ev-sau').textContent='Đợt sau: '+DOT[(w+1)%4][0]+'.';
+  const h=n=>String(n).padStart(2,'0');$('ev-dem').textContent=`${Math.floor(s/86400)} ngày ${h(Math.floor(s%86400/3600))}:${h(Math.floor(s%3600/60))}:${h(s%60)}`}
+dem();setInterval(dem,1000);
+</script>
+</body></html>

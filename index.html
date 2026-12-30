@@ -83,14 +83,14 @@ footer{border-top:1px solid #2f5d9c80;padding:26px 0;color:var(--mo);font-size:1
 <div class="the"><h3>iPhone</h3><ol><li>Mở trang này bằng Safari, bấm Chơi trên Safari.</li><li>Xoay ngang điện thoại. Lần đầu game tải khoảng 75 MB, nên dùng Wi-Fi.</li><li>Muốn có biểu tượng ngoài màn hình: ở trang chơi, bấm Chia sẻ, rồi Thêm vào MH chính.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" href="choi/">Chơi trên Safari<small>không cần cài</small></a><a class="nut xanh" data-tai="BangBang-iPhone.ipa">Tải tệp IPA<small>28 MB, iOS 15, cài qua máy tính</small></a></div></div>
 <div class="the"><h3>Windows</h3><ol><li>Tải tệp ZIP rồi giải nén.</li><li>Chạy BangBang.exe.</li><li>Nếu Windows cảnh báo: chọn Thông tin thêm, rồi Vẫn chạy.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" data-tai="BangBang-Windows.zip">Tải cho Windows<small>39 MB</small></a></div></div></div>
 <details><summary>Đã cài bản cũ thì sao?</summary><p>Cài đè lên, không cần gỡ. Tài khoản và dữ liệu nằm trên máy chủ nên không mất.</p></details>
-<details><summary>Có bản cho iPhone không?</summary><p>Có. Cách dễ nhất là chơi thẳng trên Safari. Muốn cài thành app riêng thì tải tệp IPA và dùng <a href="https://sideloadly.io" rel="noopener" target="_blank">Sideloadly</a> trên máy tính (cắm cáp, kéo tệp vào, nhập Apple ID, bấm Start, rồi bấm tin cậy trong Cài đặt). Với Apple ID miễn phí, app hết hạn sau 7 ngày: cắm máy và cài lại, tài khoản game không mất.</p></details>
+<details><summary>Có bản cho iPhone không?</summary><p>Có. Cách dễ nhất là chơi thẳng trên Safari. Tệp IPA bấm trên iPhone sẽ không tự cài được, vì Apple chặn app ngoài App Store. Muốn cài thành app riêng thì tải tệp IPA về máy tính và dùng <a href="https://sideloadly.io" rel="noopener" target="_blank">Sideloadly</a> trên máy tính (cắm cáp, kéo tệp vào, nhập Apple ID, bấm Start, rồi bấm tin cậy trong Cài đặt). Với Apple ID miễn phí, app hết hạn sau 7 ngày: cắm máy và cài lại, tài khoản game không mất.</p></details>
 <details><summary>Không vào được game?</summary><p>Đóng hẳn game rồi mở lại sau vài phút. Máy chủ có thể đang cập nhật, và game sẽ tự tìm địa chỉ mới.</p></details></div></section>
 </main>
 <footer><div class="khung">BangBang Super. Trò chơi do người hâm mộ vận hành, không liên kết với nhà phát hành Bang Bang gốc.</div></footer>
 <script>
 const $=id=>document.getElementById(id);
 const REPO=location.hostname.endsWith('.github.io')?location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]:'';
-document.querySelectorAll('[data-tai]').forEach(a=>{a.href=REPO?`https://github.com/${REPO}/releases/latest/download/${a.dataset.tai}`:'#tai'});
+document.querySelectorAll('[data-tai]').forEach(a=>{a.href='tai/'+a.dataset.tai;a.download=a.dataset.tai});
 fetch('tin.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   if(d.thong_bao){$('bao').textContent=d.thong_bao;$('bao').hidden=false}
   $('ds').replaceChildren(...d.tin.map(t=>{const e=document.createElement('article');e.className='the';

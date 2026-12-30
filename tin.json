@@ -1,6 +1,7 @@
 {
-  "thong_bao": "Bản mới: màn tải và đăng nhập đẹp hơn, chọn 30, 60, 90 hoặc 120 FPS, tên chiêu đúng màu chiêu.",
+  "thong_bao": "Bản mới: soát lại hiệu ứng chiêu của toàn bộ tank. Đã cài game thì chỉ cần mở lại, game tự cập nhật.",
   "tin": [
+    { "ngay": "2026-12-30", "loai": "Cập nhật", "tieu_de": "Hiệu ứng chiêu đầy đủ, đánh trúng mới mất máu", "noi_dung": "Thêm khoảng 60 hiệu ứng chiêu trước đây chưa hiện, sát thương khớp với lúc chiêu đánh trúng, nhiều chiêu cuối rung màn hình. Hóa đá giờ hiện đúng tượng đá. Đã cài game thì chỉ cần mở lại, game tự cập nhật." },
     { "ngay": "2026-12-30", "loai": "Cập nhật", "tieu_de": "Trận mượt hơn, tối đa 120 FPS", "noi_dung": "Chọn 30, 60, 90 hoặc 120 FPS trong Cài đặt. Điện thoại không còn tự giảm hiệu ứng, và tên chiêu hiện đúng màu của chiêu. Tải lại app để có màn tải mới." },
     { "ngay": "2026-12-30", "loai": "Tải game", "tieu_de": "Chơi ngay trên web, có cả iPhone", "noi_dung": "Bấm Chơi ngay trên web là vào game, không cần cài. Chơi chung máy chủ với Android và Windows. iPhone cũng có tệp IPA cài qua máy tính." },
     { "ngay": "2026-12-30", "loai": "Cập nhật", "tieu_de": "Sảnh Boong Tàu và trang Sự Kiện mới", "noi_dung": "Sảnh chính được làm lại cho điện thoại. Mọi sự kiện, điểm danh và quà nay nằm chung trong một nút Sự Kiện." },

@@ -1,6 +1,7 @@
 {
-  "thong_bao": "Bản 1.4: sảnh mới, 10 chương phụ bản mới, Sổ Chiến Công và Vòng Quay May Mắn.",
+  "thong_bao": "Bản mới: màn tải và đăng nhập đẹp hơn, chọn 30, 60, 90 hoặc 120 FPS, tên chiêu đúng màu chiêu.",
   "tin": [
+    { "ngay": "2026-12-30", "loai": "Cập nhật", "tieu_de": "Trận mượt hơn, tối đa 120 FPS", "noi_dung": "Chọn 30, 60, 90 hoặc 120 FPS trong Cài đặt. Điện thoại không còn tự giảm hiệu ứng, và tên chiêu hiện đúng màu của chiêu. Tải lại app để có màn tải mới." },
     { "ngay": "2026-12-30", "loai": "Tải game", "tieu_de": "Chơi ngay trên web, có cả iPhone", "noi_dung": "Bấm Chơi ngay trên web là vào game, không cần cài. Chơi chung máy chủ với Android và Windows. iPhone cũng có tệp IPA cài qua máy tính." },
     { "ngay": "2026-12-30", "loai": "Cập nhật", "tieu_de": "Sảnh Boong Tàu và trang Sự Kiện mới", "noi_dung": "Sảnh chính được làm lại cho điện thoại. Mọi sự kiện, điểm danh và quà nay nằm chung trong một nút Sự Kiện." },
     { "ngay": "2026-12-30", "loai": "Phụ bản", "tieu_de": "Thêm 10 chương, 100 ải", "noi_dung": "Từ chương 10 đến 19, mỗi chương 10 ải khó dần, quái và trùm mới, phần thưởng cao hơn. Có thêm chế độ Khó." },

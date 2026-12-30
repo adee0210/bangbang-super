@@ -30,13 +30,24 @@ nav a:hover{color:var(--vang)}
 .nut:hover{transform:translateY(-2px);filter:brightness(1.08)}.nut:active{transform:scale(.97)}
 .nut.xanh{background:linear-gradient(#2f6fc4,#174586);border-color:#7fb4f2;color:#fff}
 .nut.nho{min-height:40px;font-size:15px;padding:4px 18px;border-radius:11px}
-.dau{position:relative;overflow:hidden;background:url(img/lobby.webp) center/cover}
-.dau:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050d22f2 0,#050d22c4 42%,#050d2233 75%),linear-gradient(0deg,#050d22,#050d2200 34%)}
-.dau .khung{position:relative;padding:56px 0 72px;min-height:min(640px,84vh);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px}
-.dau .logo{width:min(400px,72vw)}
+.dau{position:relative;overflow:hidden;background:#050d22}
+.dau:before{content:"";position:absolute;inset:0;background:url(img/hero.webp) 60% 40%/cover;animation:troi 24s ease-in-out infinite alternate}
+.dau:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050d22e6 0,#050d2299 38%,#050d2200 68%),linear-gradient(0deg,#050d22 1%,#050d2200 32%)}
+@keyframes troi{to{transform:scale(1.07)}}
+.dau .khung{position:relative;z-index:1;padding:48px 0 84px;min-height:min(720px,90vh);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px}
+.dau .logo{width:min(380px,66vw);height:auto;filter:drop-shadow(0 10px 26px #000a)}
 h1{font-size:clamp(26px,4.2vw,42px);line-height:1.2;font-weight:800;max-width:15em;text-wrap:balance}
-.dau p{max-width:34em;font-size:17px}
+.dau p{max-width:32em;font-size:17px;text-shadow:0 1px 8px #000}
 .hang{display:flex;flex-wrap:wrap;gap:14px}
+.so{position:relative;z-index:2;margin-top:-46px}
+.so .khung{display:grid;grid-template-columns:repeat(4,1fr);background:linear-gradient(#14376d,#0c2146);border:2px solid var(--vang);border-radius:18px;box-shadow:0 18px 40px #0009}
+.so div div{padding:16px 10px;text-align:center;color:var(--mo);font-size:14px}.so div div+div{border-left:1px solid #2f5d9c}
+.so b{display:block;font-size:clamp(24px,3.4vw,34px);line-height:1.2;color:var(--vang);font-weight:800}
+.dan{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.xe{position:relative;border:2px solid var(--vien);border-radius:16px;overflow:hidden;background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--m) 62%,transparent),#0a1c3d 72%);text-align:center;transition:transform .2s,border-color .2s}
+.xe img{width:100%;height:auto;padding:12px 10px 0;transition:transform .25s}
+.xe span{display:block;padding:8px 6px 12px;font-weight:700;font-size:14px;line-height:1.3}
+.xe:hover{transform:translateY(-4px);border-color:var(--m)}.xe:hover img{transform:scale(1.08)}
 .bao{background:linear-gradient(90deg,#8a5410,#c9801c 50%,#8a5410);font-weight:700;padding:11px 0;text-align:center}
 section{padding:64px 0}
 h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;color:var(--vang);line-height:1.25;margin-bottom:22px}
@@ -48,37 +59,53 @@ h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;color:var(--vang);line-heigh
 .dot{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:linear-gradient(100deg,#5b2470,#7d3596);border:2px solid #e3a1ff;border-radius:18px;padding:22px;margin-bottom:18px}
 .dot img{width:92px}.dot h3{font-size:clamp(20px,3vw,28px);color:var(--vang);line-height:1.25}
 .dem{font-weight:800;font-size:20px;text-align:right;font-variant-numeric:tabular-nums}.dem small{display:block;font-size:13px;font-weight:400}
-.anh{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.anh{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.anh figure:first-child{grid-column:1/-1}
 .anh img{border-radius:14px;border:2px solid var(--vien);width:100%;height:auto}.anh figcaption{color:var(--mo);font-size:14px;margin-top:6px}
 .toi{background:#081833}
 ol{padding-left:22px}ol li{margin-bottom:6px}
 details{background:var(--the);border:2px solid var(--vien);border-radius:14px;padding:14px 18px;margin-bottom:12px}summary{font-weight:700;cursor:pointer}details p{color:var(--mo);margin-top:8px}
 footer{border-top:1px solid #2f5d9c80;padding:26px 0;color:var(--mo);font-size:14px}
-@media(max-width:760px){header .khung{gap:10px}nav{gap:14px;font-size:14px}nav .an,header .nut{display:none}.dau{background-position:68% center}.dau:before{background:linear-gradient(0deg,#050d22 8%,#050d22c0 60%,#050d2270)}.dau .khung{justify-content:flex-end;padding:40px 0 44px}.nut{flex:1 1 100%;align-items:center}.dot{grid-template-columns:auto 1fr}.dot img{width:64px}.dem{grid-column:1/-1;text-align:left}.anh{grid-template-columns:1fr}section{padding:46px 0}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:760px){header .khung{gap:10px}nav{gap:14px;font-size:14px}nav .an,header .nut{display:none}.dau:before{background-position:72% 0;background-size:auto 66%;background-repeat:no-repeat}.dau:after{background:linear-gradient(0deg,#050d22 36%,#050d2200 72%)}.dau .khung{justify-content:flex-end;padding:40px 0 72px}.dau .logo{width:min(250px,60vw)}.so .khung{grid-template-columns:repeat(2,1fr)}.so div div:nth-child(3){border-left:0}.so div div:nth-child(n+3){border-top:1px solid #2f5d9c}.dan{grid-template-columns:repeat(3,1fr);gap:10px}.xe span{font-size:12px}.nut{flex:1 1 100%;align-items:center}.dot{grid-template-columns:auto 1fr}.dot img{width:64px}.dem{grid-column:1/-1;text-align:left}.anh{grid-template-columns:1fr}section{padding:46px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header><div class="khung"><a href="#top" aria-label="BangBang Super"><img src="img/logo.webp" alt="BangBang Super" width="67" height="50"></a>
-<nav><a href="#tin">Tin tức</a><a href="#sukien">Sự kiện</a><a href="#game" class="an">Trò chơi</a><a href="#tai">Tải game</a></nav><a class="nut nho" href="#tai">Tải ngay</a></div></header>
+<nav><a href="#tin">Tin tức</a><a href="#sukien">Sự kiện</a><a href="#tank" class="an">Dàn tank</a><a href="#game" class="an">Trò chơi</a><a href="#tai">Tải game</a></nav><a class="nut nho" href="#tai">Tải ngay</a></div></header>
 <main id="top">
 <div class="dau"><div class="khung"><img class="logo" src="img/logo.webp" alt="" width="400" height="300">
-<h1>Lên tank, vào trận 5 đấu 5</h1><p>Đấu trường, xếp hạng, 19 chương phụ bản và bang hội. Chơi chung một tài khoản trên điện thoại và máy tính.</p>
+<h1>Lên tank, vào trận 5 đấu 5</h1><p>Chọn tank, phối đội hình, phá căn cứ địch. Một tài khoản chơi được trên cả điện thoại lẫn máy tính.</p>
 <div class="hang"><a class="nut" href="choi/">Chơi ngay trên web<small>iPhone, Android, máy tính, không cần cài</small></a><a class="nut" data-tai="BangBang-64bit.apk">Tải cho Android<small>Tệp APK, 27 MB</small></a><a class="nut xanh" data-tai="BangBang-Windows.zip">Tải cho Windows<small>Tệp ZIP, 39 MB</small></a></div></div></div>
+<div class="so"><div class="khung"><div><b>95</b>tank để sưu tầm</div><div><b>25</b>bản đồ đấu người</div><div><b>19</b>chương phụ bản</div><div><b>12 phút</b>tối đa mỗi trận</div></div></div>
+<section id="tank"><div class="khung"><h2>Dàn tank hiếm</h2><div class="dan">
+<div class="xe" style="--m:#ff4a3a"><img src="img/tank/10673.webp" alt="" loading="lazy" width="176" height="176"><span>Ma Vương Địa Ngục</span></div>
+<div class="xe" style="--m:#6fd8ff"><img src="img/tank/10669.webp" alt="" loading="lazy" width="176" height="176"><span>Yêu Hồ</span></div>
+<div class="xe" style="--m:#4aa8ff"><img src="img/tank/10658.webp" alt="" loading="lazy" width="176" height="176"><span>Frostmourne</span></div>
+<div class="xe" style="--m:#ff5a3a"><img src="img/tank/10650.webp" alt="" loading="lazy" width="176" height="176"><span>Robin</span></div>
+<div class="xe" style="--m:#4fd06a"><img src="img/tank/10602.webp" alt="" loading="lazy" width="176" height="176"><span>Võ Thánh</span></div>
+<div class="xe" style="--m:#c86bff"><img src="img/tank/10631.webp" alt="" loading="lazy" width="176" height="176"><span>Thợ Săn Ác Quỷ</span></div>
+<div class="xe" style="--m:#ff8a4a"><img src="img/tank/10622.webp" alt="" loading="lazy" width="176" height="176"><span>Pháp Sư Joker</span></div>
+<div class="xe" style="--m:#ffd23f"><img src="img/tank/10640.webp" alt="" loading="lazy" width="176" height="176"><span>Thiên Thần Công Lý</span></div>
+<div class="xe" style="--m:#3fe0c8"><img src="img/tank/10675.webp" alt="" loading="lazy" width="176" height="176"><span>Chúa Tể Tương Lai</span></div>
+<div class="xe" style="--m:#38c8ff"><img src="img/tank/10610.webp" alt="" loading="lazy" width="176" height="176"><span>Ca Sĩ Biển Cả</span></div>
+<div class="xe" style="--m:#ff3b3b"><img src="img/tank/10687.webp" alt="" loading="lazy" width="176" height="176"><span>Sao Chổi Đỏ</span></div>
+<div class="xe" style="--m:#a06bff"><img src="img/tank/10929.webp" alt="" loading="lazy" width="176" height="176"><span>Song Kiếm Hắc Bạch</span></div>
+</div></div></section>
 <div class="bao" id="bao" hidden></div>
-<section id="tin"><div class="khung"><h2>Tin tức và thông báo</h2><div class="luoi" id="ds"><p>Đang tải tin…</p></div></div></section>
-<section id="sukien" class="toi"><div class="khung"><h2>Sự kiện đang mở</h2>
+<section id="tin" class="toi"><div class="khung"><h2>Tin tức và thông báo</h2><div class="luoi" id="ds"><p>Đang tải tin…</p></div></div></section>
+<section id="sukien"><div class="khung"><h2>Sự kiện đang mở</h2>
 <div class="dot"><img id="ev-anh" src="img/2001561.png" alt=""><div><h3 id="ev-ten">Sự kiện tuần</h3><p>Đăng nhập, làm nhiệm vụ để gom vật phẩm rồi đổi quà. <span id="ev-sau"></span></p></div><div class="dem"><small>Kết thúc sau</small><span id="ev-dem">…</span></div></div>
 <div class="luoi">
 <div class="the"><h3>Sổ Chiến Công</h3><p>50 cấp mỗi tháng. Làm nhiệm vụ ngày và tuần để lên cấp, nhận quà ở từng cấp.</p></div>
 <div class="the"><h3>Vòng Quay May Mắn</h3><p>Mỗi ngày một lượt miễn phí. Quay đủ 150 lượt chắc chắn có giải lớn. Tỉ lệ từng ô ghi rõ trong game.</p></div>
 <div class="the"><h3>Đổi Quà</h3><p>Vật phẩm của các đợt trước vẫn đổi được. Mảnh tank và mảnh trang phục đổi thẳng trong Shop.</p></div></div></div></section>
-<section id="game"><div class="khung"><h2>Trong trò chơi</h2><div class="anh">
+<section id="game" class="toi"><div class="khung"><h2>Trong trò chơi</h2><div class="anh">
+<figure><img src="img/pvp.webp" alt="Trận 5 đấu 5 trên bản đồ băng" loading="lazy" width="1600" height="880"><figcaption>Trận 5 đấu 5</figcaption></figure>
 <figure><img src="img/lobby.webp" alt="Sảnh chính trên boong tàu" loading="lazy" width="1732" height="800"><figcaption>Sảnh Boong Tàu</figcaption></figure>
 <figure><img src="img/battle.webp" alt="Trận đấu phụ bản với nút chiêu trên màn hình" loading="lazy" width="1732" height="800"><figcaption>Phụ bản với nút chiêu cảm ứng</figcaption></figure>
 <figure><img src="img/event.webp" alt="Trang sự kiện tuần" loading="lazy" width="1732" height="800"><figcaption>Sự kiện tuần</figcaption></figure>
 <figure><img src="img/wheel.webp" alt="Vòng Quay May Mắn" loading="lazy" width="1732" height="800"><figcaption>Vòng Quay May Mắn</figcaption></figure></div></div></section>
-<section id="tai" class="toi"><div class="khung"><h2>Tải và cài đặt</h2><div class="luoi" style="margin-bottom:22px">
+<section id="tai"><div class="khung"><h2>Tải và cài đặt</h2><div class="luoi" style="margin-bottom:22px">
 <div class="the"><h3>Android</h3><ol><li>Tải tệp APK.</li><li>Mở tệp, cho phép cài từ nguồn này khi máy hỏi.</li><li>Mở game. Lần đầu game tải thêm khoảng 65 MB, nên dùng Wi-Fi.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" data-tai="BangBang-64bit.apk">Tải bản 64-bit<small>27 MB, hầu hết máy mới</small></a><a class="nut xanh" data-tai="BangBang.apk">Tải bản đầy đủ<small>52 MB, máy đời cũ</small></a></div></div>
 <div class="the"><h3>iPhone</h3><ol><li>Mở trang này bằng Safari, bấm Chơi trên Safari.</li><li>Xoay ngang điện thoại. Lần đầu game tải khoảng 75 MB, nên dùng Wi-Fi.</li><li>Muốn có biểu tượng ngoài màn hình: ở trang chơi, bấm Chia sẻ, rồi Thêm vào MH chính.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" href="choi/">Chơi trên Safari<small>không cần cài</small></a><a class="nut xanh" data-tai="BangBang-iPhone.ipa">Tải tệp IPA<small>28 MB, iOS 15, cài qua máy tính</small></a></div></div>
 <div class="the"><h3>Windows</h3><ol><li>Tải tệp ZIP rồi giải nén.</li><li>Chạy BangBang.exe.</li><li>Nếu Windows cảnh báo: chọn Thông tin thêm, rồi Vẫn chạy.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" data-tai="BangBang-Windows.zip">Tải cho Windows<small>39 MB</small></a></div></div></div>

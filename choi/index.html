@@ -10,6 +10,6 @@
   const a = new URL((await (await fetch('https://raw.githubusercontent.com/adee0210/bangbang-diachi/main/address.txt', { cache: 'no-store' })).text()).trim());
   if (a.protocol !== 'https:') throw 0;
   await fetch(a.origin + '/godot/icon.png', { mode: 'no-cors', cache: 'no-store', signal: AbortSignal.timeout(12000) });
-  location.replace(a.origin + '/godot/index.html');
+  location.replace(a.origin + '/godot/index.html?v=' + Date.now());   // always the newest page
 })().catch(() => { document.getElementById('t').innerHTML = 'Máy chủ đang tắt hoặc mạng lỗi. <a href="">Thử lại</a>'; });
 </script></body></html>

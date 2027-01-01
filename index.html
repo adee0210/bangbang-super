@@ -29,6 +29,7 @@ nav a:hover{color:var(--vang)}
 .nut small{font-size:12px;font-weight:700}
 .nut:hover{transform:translateY(-2px);filter:brightness(1.08)}.nut:active{transform:scale(.97)}
 .nut.xanh{background:linear-gradient(#2f6fc4,#174586);border-color:#7fb4f2;color:#fff}
+.nut.dc{background:linear-gradient(#7289ff,#4752c4);border-color:#c3cbff;color:#fff}[data-dc][hidden]{display:none}
 .nut.nho{min-height:40px;font-size:15px;padding:4px 18px;border-radius:11px}
 .dau{position:relative;overflow:hidden;background:#050d22}
 .dau:before{content:"";position:absolute;inset:0;background:url(img/hero.webp) 60% 40%/cover;animation:troi 24s ease-in-out infinite alternate}
@@ -71,11 +72,11 @@ footer{border-top:1px solid #2f5d9c80;padding:26px 0;color:var(--mo);font-size:1
 </head>
 <body>
 <header><div class="khung"><a href="#top" aria-label="BangBang Super"><img src="img/logo.webp" alt="BangBang Super" width="67" height="50"></a>
-<nav><a href="#tin">Tin tức</a><a href="#sukien">Sự kiện</a><a href="#tank" class="an">Dàn tank</a><a href="#game" class="an">Trò chơi</a><a href="#tai">Tải game</a></nav><a class="nut nho" href="#tai">Tải ngay</a></div></header>
+<nav><a href="#tin">Tin tức</a><a href="#sukien">Sự kiện</a><a href="#tank" class="an">Dàn tank</a><a href="#game" class="an">Trò chơi</a><a href="#tai">Tải game</a><a data-dc hidden>Nhóm Discord</a></nav><a class="nut nho" href="#tai">Tải ngay</a></div></header>
 <main id="top">
 <div class="dau"><div class="khung"><img class="logo" src="img/logo.webp" alt="" width="400" height="300">
 <h1>Lên tank, vào trận 5 đấu 5</h1><p>Chọn tank, phối đội hình, phá căn cứ địch. Một tài khoản chơi được trên cả điện thoại lẫn máy tính.</p>
-<div class="hang"><a class="nut" href="choi/">Chơi ngay trên web<small>iPhone, Android, máy tính, không cần cài</small></a><a class="nut" data-tai="BangBang-64bit.apk">Tải cho Android<small>Tệp APK, 27 MB</small></a><a class="nut xanh" data-tai="BangBang-Windows.zip">Tải cho Windows<small>Tệp ZIP, 39 MB</small></a></div></div></div>
+<div class="hang"><a class="nut" href="choi/">Chơi ngay trên web<small>iPhone, Android, máy tính, không cần cài</small></a><a class="nut" data-tai="BangBang-64bit.apk">Tải cho Android<small>Tệp APK, 27 MB</small></a><a class="nut xanh" data-tai="BangBang-Windows.zip">Tải cho Windows<small>Tệp ZIP, 39 MB</small></a><a class="nut dc" data-dc hidden>Vào nhóm Discord<small>Trò chuyện, xem thông báo, báo lỗi</small></a></div></div></div>
 <div class="so"><div class="khung"><div><b>95</b>tank để sưu tầm</div><div><b>25</b>bản đồ đấu người</div><div><b>19</b>chương phụ bản</div><div><b>12 phút</b>tối đa mỗi trận</div></div></div>
 <section id="tank"><div class="khung"><h2>Dàn tank hiếm</h2><div class="dan">
 <div class="xe" style="--m:#ff4a3a"><img src="img/tank/10673.webp" alt="" loading="lazy" width="176" height="176"><span>Ma Vương Địa Ngục</span></div>
@@ -109,6 +110,7 @@ footer{border-top:1px solid #2f5d9c80;padding:26px 0;color:var(--mo);font-size:1
 <div class="the"><h3>Android</h3><ol><li>Tải tệp APK.</li><li>Mở tệp, cho phép cài từ nguồn này khi máy hỏi.</li><li>Mở game. Lần đầu game tải thêm khoảng 65 MB, nên dùng Wi-Fi.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" data-tai="BangBang-64bit.apk">Tải bản 64-bit<small>27 MB, hầu hết máy mới</small></a><a class="nut xanh" data-tai="BangBang.apk">Tải bản đầy đủ<small>52 MB, máy đời cũ</small></a></div></div>
 <div class="the"><h3>iPhone</h3><ol><li>Mở trang này bằng Safari, bấm Chơi trên Safari.</li><li>Xoay ngang điện thoại. Lần đầu game tải khoảng 75 MB, nên dùng Wi-Fi.</li><li>Muốn có biểu tượng ngoài màn hình: ở trang chơi, bấm Chia sẻ, rồi Thêm vào MH chính.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" href="choi/">Chơi trên Safari<small>không cần cài</small></a><a class="nut xanh" data-tai="BangBang-iPhone.ipa">Tải tệp IPA<small>28 MB, iOS 15, cài qua máy tính</small></a></div></div>
 <div class="the"><h3>Windows</h3><ol><li>Tải tệp ZIP rồi giải nén.</li><li>Chạy BangBang.exe.</li><li>Nếu Windows cảnh báo: chọn Thông tin thêm, rồi Vẫn chạy.</li></ol><div class="hang" style="margin-top:14px"><a class="nut" data-tai="BangBang-Windows.zip">Tải cho Windows<small>39 MB</small></a></div></div></div>
+<details data-dc hidden><summary>Làm sao có mã mời để đăng ký?</summary><p>Vào <a data-dc hidden>nhóm Discord của game</a>, sang kênh nhắn-bot gõ /moi, bot trả lời riêng mã của bạn. Quên mật khẩu thì bấm "Quên mật khẩu?" trong game.</p></details>
 <details><summary>Đã cài bản cũ thì sao?</summary><p>Cài đè lên, không cần gỡ. Tài khoản và dữ liệu nằm trên máy chủ nên không mất.</p></details>
 <details><summary>Có bản cho iPhone không?</summary><p>Có. Cách dễ nhất là chơi thẳng trên Safari. Tệp IPA bấm trên iPhone sẽ không tự cài được, vì Apple chặn app ngoài App Store. Muốn cài thành app riêng thì tải tệp IPA về máy tính và dùng <a href="https://sideloadly.io" rel="noopener" target="_blank">Sideloadly</a> trên máy tính (cắm cáp, kéo tệp vào, nhập Apple ID, bấm Start, rồi bấm tin cậy trong Cài đặt). Với Apple ID miễn phí, app hết hạn sau 7 ngày: cắm máy và cài lại, tài khoản game không mất.</p></details>
 <details><summary>Không vào được game?</summary><p>Đóng hẳn game rồi mở lại sau vài phút. Máy chủ có thể đang cập nhật, và game sẽ tự tìm địa chỉ mới.</p></details></div></section>
@@ -120,6 +122,7 @@ const REPO=location.hostname.endsWith('.github.io')?location.hostname.split('.')
 document.querySelectorAll('[data-tai]').forEach(a=>{a.href='tai/'+a.dataset.tai;a.download=a.dataset.tai});
 fetch('tin.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   if(d.thong_bao){$('bao').textContent=d.thong_bao;$('bao').hidden=false}
+  document.querySelectorAll('[data-dc]').forEach(a=>{const u=d.discord||'';if(!/^https:\/\/(discord\.gg|discord\.com\/invite)\/[\w-]+$/.test(u))return;if(a.tagName==='A'){a.href=u;a.target='_blank';a.rel='noopener'}a.hidden=false});
   $('ds').replaceChildren(...d.tin.map(t=>{const e=document.createElement('article');e.className='the';
     const p=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;x.textContent=txt;e.append(x)};
     p('div','nhan',t.loai+' · '+t.ngay.split('-').reverse().join('/'));p('h3','',t.tieu_de);p('p','',t.noi_dung);return e}))
